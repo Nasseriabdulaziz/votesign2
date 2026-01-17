@@ -1,0 +1,169 @@
+# depslib dependency file v1.0
+1763825980 source:/home/ndam/Documents/cinema/Seat.cpp
+	"Seat.h"
+	<sstream>
+	<iomanip>
+
+1763825965 /home/ndam/Documents/cinema/Seat.h
+	<string>
+	<mutex>
+	<chrono>
+
+1763826113 source:/home/ndam/Documents/cinema/CinemaSystem.cpp
+	"CinemaSystem.h"
+	"UI.h"
+	<iostream>
+	<random>
+	<thread>
+	<chrono>
+
+1763826094 /home/ndam/Documents/cinema/CinemaSystem.h
+	"Reservation.h"
+	"GroupBooking.h"
+	<memory>
+	<thread>
+	<atomic>
+	<vector>
+	<string>
+
+1763826001 /home/ndam/Documents/cinema/Reservation.h
+	"Seat.h"
+	<queue>
+	<vector>
+	<memory>
+	<mutex>
+	<condition_variable>
+	<atomic>
+	<string>
+	<unordered_map>
+
+1763826056 /home/ndam/Documents/cinema/GroupBooking.h
+	"Seat.h"
+	<vector>
+	<memory>
+	<algorithm>
+	<mutex>
+	<string>
+
+1768651547 source:/home/ndam/Documents/cinema/main.cpp
+	<iostream>
+	<cstdlib>
+	<thread>
+	<chrono>
+	"CinemaSystem.h"
+	"UI.h"
+
+1763826073 source:/home/ndam/Documents/cinema/GroupBooking.cpp
+	"GroupBooking.h"
+	<iostream>
+	<algorithm>
+
+1763826035 source:/home/ndam/Documents/cinema/Reservation.cpp
+	"Reservation.h"
+	<iostream>
+	<chrono>
+	<random>
+	<thread>
+	<unordered_map>
+	<iomanip>
+	<sstream>
+
+1763826170 /home/ndam/Documents/cinema/UI.h
+	<iostream>
+	<string>
+	<vector>
+	<memory>
+
+1768652325 source:/home/ndam/Documents/cinema/UI.cpp
+	"UI.h"
+	"Seat.h"
+	<iostream>
+	<chrono>
+	<thread>
+	<iomanip>
+	<sstream>
+
+1763826113 source:/home/ndam/Documents/cinema-reservation-system/CinemaSystem.cpp
+	"CinemaSystem.h"
+	"UI.h"
+	<iostream>
+	<random>
+	<thread>
+	<chrono>
+
+1763826094 /home/ndam/Documents/cinema-reservation-system/CinemaSystem.h
+	"Reservation.h"
+	"GroupBooking.h"
+	<memory>
+	<thread>
+	<atomic>
+	<vector>
+	<string>
+
+1763826001 /home/ndam/Documents/cinema-reservation-system/Reservation.h
+	"Seat.h"
+	<queue>
+	<vector>
+	<memory>
+	<mutex>
+	<condition_variable>
+	<atomic>
+	<string>
+	<unordered_map>
+
+1763825965 /home/ndam/Documents/cinema-reservation-system/Seat.h
+	<string>
+	<mutex>
+	<chrono>
+
+1763826056 /home/ndam/Documents/cinema-reservation-system/GroupBooking.h
+	"Seat.h"
+	<vector>
+	<memory>
+	<algorithm>
+	<mutex>
+	<string>
+
+1763826170 /home/ndam/Documents/cinema-reservation-system/UI.h
+	<iostream>
+	<string>
+	<vector>
+	<memory>
+
+1763826073 source:/home/ndam/Documents/cinema-reservation-system/GroupBooking.cpp
+	"GroupBooking.h"
+	<iostream>
+	<algorithm>
+
+1768651547 source:/home/ndam/Documents/cinema-reservation-system/main.cpp
+	<iostream>
+	<cstdlib>
+	<thread>
+	<chrono>
+	"CinemaSystem.h"
+	"UI.h"
+
+1763826035 source:/home/ndam/Documents/cinema-reservation-system/Reservation.cpp
+	"Reservation.h"
+	<iostream>
+	<chrono>
+	<random>
+	<thread>
+	<unordered_map>
+	<iomanip>
+	<sstream>
+
+1763825980 source:/home/ndam/Documents/cinema-reservation-system/Seat.cpp
+	"Seat.h"
+	<sstream>
+	<iomanip>
+
+1768652325 source:/home/ndam/Documents/cinema-reservation-system/UI.cpp
+	"UI.h"
+	"Seat.h"
+	<iostream>
+	<chrono>
+	<thread>
+	<iomanip>
+	<sstream>
+

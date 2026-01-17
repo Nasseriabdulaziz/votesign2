@@ -1,0 +1,59 @@
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « reserveSingleSeat(CinemaSystem&) » :
+/home/ndam/Documents/cinema/main.cpp:29 : référence indéfinie vers « UI::getStringInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:30 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:32 : référence indéfinie vers « UI::loadingAnimation(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:35 : référence indéfinie vers « UI::printSuccess(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:37 : référence indéfinie vers « UI::printError(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « reserveGroupSeats(CinemaSystem&) » :
+/home/ndam/Documents/cinema/main.cpp:50 : référence indéfinie vers « UI::getStringInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:51 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:52 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:54 : référence indéfinie vers « UI::loadingAnimation(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:57 : référence indéfinie vers « UI::printSuccess(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:59 : référence indéfinie vers « UI::printError(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « reserveSpecificSeats(CinemaSystem&) » :
+/home/ndam/Documents/cinema/main.cpp:72 : référence indéfinie vers « UI::getStringInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:73 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:78 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:82 : référence indéfinie vers « UI::loadingAnimation(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:85 : référence indéfinie vers « UI::printSuccess(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:87 : référence indéfinie vers « UI::printError(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « displaySeatMap(CinemaSystem&) » :
+/home/ndam/Documents/cinema/main.cpp:97 : référence indéfinie vers « UI::printInfo(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « displayStatistics(CinemaSystem&) » :
+/home/ndam/Documents/cinema/main.cpp:108 : référence indéfinie vers « UI::printInfo(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « runSimulation(CinemaSystem&) » :
+/home/ndam/Documents/cinema/main.cpp:122 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:123 : référence indéfinie vers « UI::getIntInput(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:126 : référence indéfinie vers « UI::loadingAnimation(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:129 : référence indéfinie vers « UI::printInfo(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:135 : référence indéfinie vers « UI::printSuccess(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/ccNQ664C.o : dans la fonction « main » :
+/home/ndam/Documents/cinema/main.cpp:156 : référence indéfinie vers « UI::loadingAnimation(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:160 : référence indéfinie vers « UI::printSuccess(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:169 : référence indéfinie vers « UI::getChoice(int, int) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:191 : référence indéfinie vers « UI::printInfo(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/main.cpp:197 : référence indéfinie vers « UI::printInfo(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::startSystem() » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:25 : référence indéfinie vers « ReservationSystem::startProcessing() »
+/usr/bin/ld : /home/ndam/Documents/cinema/CinemaSystem.cpp:27 : référence indéfinie vers « ReservationSystem::processRequests() »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::stopSystem() » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:36 : référence indéfinie vers « ReservationSystem::stopProcessing() »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::reserveSeat(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:52 : référence indéfinie vers « ReservationSystem::requestSeat(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int) »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::reserveGroupSeats(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:77 : référence indéfinie vers « ReservationSystem::registerMultipleReservations(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<int, std::allocator<int> > const&) »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::reserveSpecificSeats(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<int, std::allocator<int> > const&) » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:105 : référence indéfinie vers « GroupBooking::reserveMultipleSeats(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<int, std::allocator<int> > const&) »
+/usr/bin/ld : /home/ndam/Documents/cinema/CinemaSystem.cpp:109 : référence indéfinie vers « ReservationSystem::registerMultipleReservations(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<int, std::allocator<int> > const&) »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::showStatistics() const » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:129 : référence indéfinie vers « ReservationSystem::displayStatistics() const »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « CinemaSystem::getAvailableSeats() const » :
+/home/ndam/Documents/cinema/CinemaSystem.cpp:136 : référence indéfinie vers « ReservationSystem::getAvailableSeatsCount() const »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « std::_MakeUniq<ReservationSystem>::__single_object std::make_unique<ReservationSystem, int&>(int&) » :
+/usr/include/c++/11/bits/unique_ptr.h:962 : référence indéfinie vers « ReservationSystem::ReservationSystem(int) »
+/usr/bin/ld : /tmp/cc0ggAbm.o : dans la fonction « std::default_delete<ReservationSystem>::operator()(ReservationSystem*) const » :
+/usr/include/c++/11/bits/unique_ptr.h:85 : référence indéfinie vers « ReservationSystem::~ReservationSystem() »
+/usr/bin/ld : /tmp/ccW0Or0W.o : dans la fonction « GroupBooking::reserveAdjacentSeats(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int) » :
+/home/ndam/Documents/cinema/GroupBooking.cpp:49 : référence indéfinie vers « GroupBooking::reserveMultipleSeats(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::vector<int, std::allocator<int> > const&) »
+collect2: error: ld returned 1 exit status
